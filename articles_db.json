@@ -1684,56 +1684,5 @@
     "sous_cat": "autre",
     "source_id": "gazette-yvelines",
     "image": "https://tr78.fr/wp-content/uploads/2026/11/471133733_1133194344843027_6000996384210181006_n.jpg"
-  },
-  {
-    "source": "Le Parisien",
-    "titre": "« À tout moment, je me dis qu’on va me tirer dessus » : au collège de Ramatou, blessée lors de l’attentat raciste dans les Yvelines, ses camarades ont peur",
-    "lien": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNT1VMWkZCVEFaUXVHdW5zTExEeDE1SFA0NUVibVZmN3VfSjB1TTFfbVdFNU5fc0kxeXN3OTFoQ3BRSWYwTHI0SDM2ZnZ2eTNLZmFqMllaQUE4RUd1ZHR1NnUwVkpCX0pQR0hWNlIyWXBHcEN4bThXbUNIWGpBaXpUdTFGT1BHSnh0dTlVaFB1aGFNQ2FucFNjSnh6X1p3ZUlTWllMSTZaWkttMUtYXzlMYmd4RnJOYlpGdEJiSklxbFpDcTlhNXEyZW1iSWZmRjdGVUdkMlY4WkdiZ1BPT1pUSks3Rkh6UlpqcDRPOTc4VW95d004aHZrRDRSV2kyY0lIYkJIcUdTb0hDNHhYZkh6RGNFemlTWEpCWkJpNmp6U3cxcjNCYjhad1NDODRObkNQd2J1c0lZa3Y0UjJ5YkpPMDJlYzNQZlE?oc=5",
-    "date": "2026-11-02",
-    "date_iso": "2026-11-02T18:11:19+00:00",
-    "resume": "« À tout moment, je me dis qu’on va me tirer dessus » : au collège de Ramatou, blessée lors de l’attentat raciste dans les Yvelines, ses camarades ont peur  Le Parisien",
-    "categorie": "yvelines",
-    "sous_cat": "autre",
-    "source_id": "yvelines-google",
-    "image": "",
-    "img_checked": true
-  },
-  {
-    "source": "La Gazette en Yvelines",
-    "titre": "Sécheresse : les restrictions d’eau s’allègent dans les Yvelines, la zone Seine reste en alerte",
-    "lien": "https://tr78.fr/2026/11/02/secheresse-les-restrictions-deau-sallegent-dans-les-yvelines-la-zone-seine-reste-en-alerte/",
-    "date": "2026-11-02",
-    "date_iso": "2026-11-02T11:01:48+00:00",
-    "resume": "Depuis le 31 octobre, le préfet des Yvelines a assoupli les restrictions d’usage de l’eau : la zone Seine passe de l’alerte renforcée à l’alerte, les zones Centre et Ouest en vigilance. Les cours d’eau restent toutefois fragiles et les nappes basses.",
-    "categorie": "yvelines",
-    "sous_cat": "autre",
-    "source_id": "gazette-yvelines",
-    "image": "https://tr78.fr/wp-content/uploads/2023/07/1280-Vallee-de-Seine-Secheresse-Couverture.jpg"
-  },
-  {
-    "source": "Conseil départemental des Yvelines",
-    "titre": "Le Département inaugure le nouveau collège Maryse-Bastié de Vélizy",
-    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa3M5U3RVMXN4YXU3QlhRdHlCQ2pKNVBDU0Etb29UbGdINnlENGsydUhNNUZkdDI3YjRaRjJXZzhiNmFqQmdJY0dGSTE1WkozSUhsTUlWNERIQXNRazJISHROcHNRdHctX2JXTDlvTkNFZEJUX2xweUU3cUVOS2NZRlB0ZTg0UGFQRGdZUDk1TmFYUk4xUmQ4RllUakZGdzQwUm5xYVhSb2hsR2dzU2c1M2dn?oc=5",
-    "date": "2026-11-02",
-    "date_iso": "2026-11-02T10:58:14+00:00",
-    "resume": "Le Département inaugure le nouveau collège Maryse-Bastié de Vélizy  Conseil départemental des Yvelines",
-    "categorie": "yvelines",
-    "sous_cat": "autre",
-    "source_id": "yvelines-google",
-    "image": "",
-    "img_checked": true
-  },
-  {
-    "source": "InfosYvelines",
-    "titre": "Poissy : le salon des 4h de l'emploi se tient aujourd'hui",
-    "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPck9vSlZpMUJEeTRRRTh5RThEcXVVdW5FaEM0bXNhTDh6Q3JxdGFGRml1SlI4RUd4M1dnUWJIb2tXamo2ZWp5alo0VjZZaXlwc2NNMGNOaThkMlN2aHZxdjBFYXlrMFp2OER4U1Z1ZGViOU5IWkR6dkZQclhUYVZ6OTI0SGVaX1U?oc=5",
-    "date": "2026-11-02",
-    "date_iso": "2026-11-02T03:02:11+00:00",
-    "resume": "Poissy : le salon des 4h de l'emploi se tient aujourd'hui  InfosYvelines",
-    "categorie": "yvelines",
-    "sous_cat": "autre",
-    "source_id": "yvelines-google",
-    "image": "",
-    "img_checked": true
   }
 ]
