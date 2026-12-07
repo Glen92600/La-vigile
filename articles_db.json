@@ -1622,41 +1622,5 @@
     "source_id": "yvelines-google",
     "image": "",
     "img_checked": true
-  },
-  {
-    "source": "La Gazette en Yvelines",
-    "titre": "Après les manifestations lycéennes, le ministre de l’Éducation vient écouter les élèves de Conflans-Sainte-Honorine",
-    "lien": "https://tr78.fr/2026/11/06/72761/",
-    "date": "2026-11-06",
-    "date_iso": "2026-11-06T16:01:15+00:00",
-    "resume": "Le ministre de l’Éducation nationale était en visite au lycée Jules-Ferry de Conflans-Sainte-Honorine ce 6 novembre. Cet établissement scolaire fait partie des 200 plus grands contributeurs de la plateforme en ligne Agora, qui recensait les doléances des lycéens.",
-    "categorie": "yvelines",
-    "sous_cat": "autre",
-    "source_id": "gazette-yvelines",
-    "image": "https://tr78.fr/wp-content/uploads/2026/11/IMG_8259-scaled.jpg"
-  },
-  {
-    "source": "La Gazette en Yvelines",
-    "titre": "À Mantes-la-Jolie, l’atelier qui fera rouler le RER E est entré en service",
-    "lien": "https://tr78.fr/2026/11/06/a-mantes-la-jolie-latelier-qui-fera-rouler-le-rer-e-est-entre-en-service/",
-    "date": "2026-11-06",
-    "date_iso": "2026-11-06T13:54:19+00:00",
-    "resume": "L’atelier de maintenance de Mantes-la-Jolie, dédié aux rames du RER E, a été inauguré ce vendredi 6 novembre, à moins de quatre mois de l’arrivée de la ligne dans les Yvelines. Ce site de 17 000 m², à cheval sur Mantes-la-Jolie, Mantes-la-Ville et Buchelay, entretiendra un tiers des trains de la ligne et emploiera 230 personnes à terme.",
-    "categorie": "yvelines",
-    "sous_cat": "autre",
-    "source_id": "gazette-yvelines",
-    "image": "https://tr78.fr/wp-content/uploads/2026/11/EOLETechnicentre-scaled.jpg"
-  },
-  {
-    "source": "La Gazette en Yvelines",
-    "titre": "Onze professionnels de santé réunis dans la maison médicale de Saint-Arnoult-en-Yvelines",
-    "lien": "https://tr78.fr/2026/11/06/la-maison-medicale-de-saint-arnoult-en-yvelines-inauguree/",
-    "date": "2026-11-06",
-    "date_iso": "2026-11-06T07:00:02+00:00",
-    "resume": "La maison médicale départementale de Saint-Arnoult-en-Yvelines a été inaugurée le 3 novembre. Elle portera le nom du docteur André Laucher, médecin généraliste de Saint-Arnoult-en-Yvelines, médecin volontaire du SDIS78, mobilisé et décédé lors de la crise sanitaire du Covid-19.",
-    "categorie": "yvelines",
-    "sous_cat": "autre",
-    "source_id": "gazette-yvelines",
-    "image": "https://tr78.fr/wp-content/uploads/2026/11/Saint-Arnoult-en-Yvelines-Maison-Medicale-Credit-Photo-Ville-de-Saint-Arnoult-en-Yvelines.jpg"
   }
 ]
