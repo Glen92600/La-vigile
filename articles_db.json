@@ -1,5 +1,18 @@
 [
   {
+    "source": "mesinfos",
+    "titre": "Chanteloup-les-Vignes (78) : élection présidentielle 2027 - mesinfos",
+    "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMGY3YnN3MV9nZmpkU2gxSVdRQjFfR1o4em9MUHRycGFxS2N0cF9QdE9INDd5ekd1aVVEbFc2TjcxN3BHUmNjdHJEUlJQUkdOQkgwWlBIN25hNzMtMmp6cHRPQXc1S1d6TWZqbnNZcHNUUmpmQ0pOVjdZSkxENE1XdVZVNUo1ZUVMMHEw?oc=5",
+    "date": "2026-12-07",
+    "date_iso": "2026-12-07T19:58:28+00:00",
+    "resume": "Chanteloup-les-Vignes (78) : élection présidentielle 2027 - mesinfos  mesinfos",
+    "categorie": "chanteloup",
+    "sous_cat": "politique",
+    "source_id": "chanteloup-google",
+    "image": "",
+    "img_checked": true
+  },
+  {
     "source": "Gala",
     "titre": "Yaël Braun-Pivet a 56 ans : avant la politique, elle a travaillé pour l’une des plus célèbres associations caritatives françaises à Chanteloup-les-Vignes puis à Sartrouville",
     "lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQSWo2aGc1dzFucXdFdktsdkJSek85d1BmZ2p6d01qNjJtcnF6WV9ReEQ3WUViWjhVQS1QWktXcWZrZjV5VjdFQnREcTNuTk1DcUR2R2h3d1NnbERmci00SDlxdGtfLUliZ19UNDZZSTFmdFlKZXhCMkFQQmRqdXRqaENEdXU0TWNiY0Y4ek95Mzg4TUM2eERuS1RXV3U1TWx4OE9NWDBGdHBhX2RYYXNVNlZzanZKQ1dGOTF6RWlnZjVOcmEyVWFZVTFwR2o5ZkVIUG9jYzJpdUpmNjNxVGFBaW41ZTlIWHlfWEE0MFVIeVg0aG9YUm1kUzdfYXJ4N3RFVEc4a2wtbU1nenVLVkdaakd2WmF5TnBmdWtwTTZYV255ZzJTbV9MR0R6R0UwMEpfZzE0?oc=5",
@@ -1621,55 +1634,6 @@
     "categorie": "chanteloup",
     "sous_cat": "autre",
     "source_id": "presse-ouestfrance",
-    "image": "",
-    "img_checked": true
-  },
-  {
-    "source": "La Gazette en Yvelines",
-    "titre": "Ligne J : quelques jours après leur reprise, des trains Paris-Conflans sont de nouveau retirés",
-    "lien": "https://tr78.fr/2026/11/07/ligne-j-quelques-jours-apres-leur-reprise-des-trains-paris-conflans-sont-de-nouveau-retirees/",
-    "date": "2026-11-07",
-    "date_iso": "2026-11-07T15:01:13+00:00",
-    "resume": "SNCF Transilien retire temporairement certaines missions entre Paris et Conflans-Sainte-Honorine, faute de matériel roulant disponible. Pour l’association d’usagers Plus de trains, c’est « une sacrée mauvaise nouvelle » au moment où les trains sont les plus chargés.",
-    "categorie": "yvelines",
-    "sous_cat": "autre",
-    "source_id": "gazette-yvelines",
-    "image": "https://tr78.fr/wp-content/uploads/2025/12/1280-illustration-train-ligne-J-direction-mantes-gare-poissy-nuit.jpg"
-  },
-  {
-    "source": "La Gazette en Yvelines",
-    "titre": "Rue de l’Étang à Verneuil-sur-Seine : les riverains votent à 82,8 % pour garder le double sens",
-    "lien": "https://tr78.fr/2026/11/07/rue-de-letang-a-verneuil-sur-seine-les-riverains-votent-a-828-pour-garder-le-double-sens/",
-    "date": "2026-11-07",
-    "date_iso": "2026-11-07T13:01:30+00:00",
-    "resume": "Réunis le jeudi 5 novembre à l’Espace Maurice-Béjart, les riverains de la rue de l’Étang ont écarté, lors d’un vote à bulletins secrets, le passage à sens unique. La Ville de Verneuil-sur-Seine va désormais étudier avec GPSEO des aménagements pour la sécurité du quartier.",
-    "categorie": "gpseo",
-    "sous_cat": "autre",
-    "source_id": "gpseo-gazette78",
-    "image": "https://tr78.fr/wp-content/uploads/2026/11/ReuPubliqueVerneuil.jpeg"
-  },
-  {
-    "source": "La Gazette en Yvelines",
-    "titre": "Rénovation des lycées : huit établissements yvelinois dans la liste prioritaire du gouvernement",
-    "lien": "https://tr78.fr/2026/11/07/renovation-des-lycees-huit-etablissements-yvelinois-dans-la-liste-prioritaire-du-gouvernement/",
-    "date": "2026-11-07",
-    "date_iso": "2026-11-07T11:01:36+00:00",
-    "resume": "Sur les 200 lycées jugés prioritaires par le ministère de l’Éducation nationale pour des réparations ou des rénovations, huit se trouvent dans les Yvelines. La liste est issue des signalements de lycéens, mais les travaux, les budgets et les calendriers restent à définir avec la Région.",
-    "categorie": "yvelines",
-    "sous_cat": "autre",
-    "source_id": "gazette-yvelines",
-    "image": "https://tr78.fr/wp-content/uploads/2026/11/DSC00480-scaled.jpg"
-  },
-  {
-    "source": "Actu.fr",
-    "titre": "Au bord des autoroutes, ces sculptures accompagnent des millions de Français : elles ont été imaginées dans les Yvelines",
-    "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOMHNuTjNzWUE0TG9WUjBKNlRzdmRiYlp2MHZwM1BuVmJvRE04WkhnNE9HRlV3NUF6dWFrWFhyTnYwcm4xdGJRTnA1U1BCWHZaVWVhZjJYRU90QWZnZW5jOW5USzkzVEZmTEk5anY3NnZROFVMTXAtMmlEcTZvVHdUMGF3TURmMF9CejMtejVZQUpSWkwtMkxGY084Mk9zenZWMFE2eG02SUxNcHFDVkxyMGF6eVBwVkRsSkNCa1ptN3hneDNzSlZscVBQcE5HYU1MTE5ZLV9xSmpSSmRoT1d6OUFJYVllU09yZzFDa1Q2NEVFT0YyLXRSd2lfZm5qbkxfWDZNcDJjSQ?oc=5",
-    "date": "2026-11-07",
-    "date_iso": "2026-11-07T06:16:02+00:00",
-    "resume": "Au bord des autoroutes, ces sculptures accompagnent des millions de Français : elles ont été imaginées dans les Yvelines  Actu.fr",
-    "categorie": "yvelines",
-    "sous_cat": "autre",
-    "source_id": "yvelines-google",
     "image": "",
     "img_checked": true
   }
