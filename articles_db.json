@@ -1662,55 +1662,5 @@
     "source_id": "chanteloup-google",
     "image": "",
     "img_checked": true
-  },
-  {
-    "source": "Yahoo Actualités",
-    "titre": "INFO BFMTV. Des heurts avec la police après des rodéos urbains dans les Yvelines, au moins quatre personnes interpellées",
-    "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUWExZUlTdGtOZjdVOThJSlhCRG1ZWVNBXzVMdjRMVG51SFBlczBpYjRyU2htRUhFbHRJZXVqYmFYRTdad3JjdjJzdHZ4RW9DQnVjakt6RVdwZjhqVmdiV0E4RU5BWGZMWVRFZ2VyUFphbEgxZHVWRUtZWkhNdEpvRzB3?oc=5",
-    "date": "2026-11-08",
-    "date_iso": "2026-11-08T19:28:14+00:00",
-    "resume": "INFO BFMTV. Des heurts avec la police après des rodéos urbains dans les Yvelines, au moins quatre personnes interpellées  Yahoo Actualités",
-    "categorie": "chanteloup",
-    "sous_cat": "securite",
-    "source_id": "chanteloup-google",
-    "image": "",
-    "img_checked": true
-  },
-  {
-    "source": "La Gazette en Yvelines",
-    "titre": "Le salon Vin & Gourmets revient les 14 et 15 novembre à Andrésy",
-    "lien": "https://tr78.fr/2026/11/08/le-salon-vin-gourmets-revient-les-14-et-15-novembre-a-andresy/",
-    "date": "2026-11-08",
-    "date_iso": "2026-11-08T14:01:08+00:00",
-    "resume": "Une trentaine d’exposants, vins, fromages, miels, chocolats et plats à emporter, se retrouvent ce week-end à l’Espace Julien Green pour la 24e édition du salon gastronomique de la ville.",
-    "categorie": "yvelines",
-    "sous_cat": "autre",
-    "source_id": "gazette-yvelines",
-    "image": "https://tr78.fr/wp-content/uploads/2022/02/1280-web-2022-01-19-Andresy-Espace-Julien-Green.jpg"
-  },
-  {
-    "source": "La Gazette en Yvelines",
-    "titre": "Aux Mureaux, la nouvelle caserne de pompier se construit… et s’ouvre aux femmes",
-    "lien": "https://tr78.fr/2026/11/08/aux-mureaux-la-nouvelle-caserne-de-pompier-se-construit-et-souvre-aux-femmes/",
-    "date": "2026-11-08",
-    "date_iso": "2026-11-08T08:00:30+00:00",
-    "resume": "Le Département des Yvelines organisait le 6 novembre une visite de chantier de la future caserne de pompiers des Mureaux. Le bâtiment disposera de vestiaires séparés, ce qui permettra enfin d’accueillir des femmes sapeurs-pompiers.",
-    "categorie": "yvelines",
-    "sous_cat": "autre",
-    "source_id": "gazette-yvelines",
-    "image": "https://tr78.fr/wp-content/uploads/2026/11/DSC00490-scaled.jpg"
-  },
-  {
-    "source": "Ouest-France",
-    "titre": "VERNEUIL S/SEINE US - CHANTELOUP LES V. US 0-1",
-    "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdy1UTm9QaGhtTGFidHF2U1hFV0FfczY1MEp2T3lmeEM4Y1RrdjZNUEN0WEVzRWZKOVdGU0lRSDhnenU0Yl90Y2hzcERja3hPTjRxbElna3RzNGtLa043a1ZLeEV1N3JCSFhSZ2FUWVpmMjJ2TTNqX2xJUDEyc1Y0aTgtOW5tdE5HR3ByU3JZZ0lfYmdIM0FWTE4xQ3ZvYUVNdTNFRVVfV1c1dDdsMnlHS0xGYVpUaG95bkUxMQ?oc=5",
-    "date": "2026-11-08",
-    "date_iso": "2026-11-08T08:00:00+00:00",
-    "resume": "VERNEUIL S/SEINE US - CHANTELOUP LES V. US 0-1  Ouest-France",
-    "categorie": "chanteloup",
-    "sous_cat": "autre",
-    "source_id": "presse-ouestfrance",
-    "image": "",
-    "img_checked": true
   }
 ]
