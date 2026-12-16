@@ -1,6 +1,18 @@
 [
   {
     "source": "La Gazette en Yvelines",
+    "titre": "Paris-Nice 2027 : Verneuil-sur-Seine accueillera le départ de la Course au soleil",
+    "lien": "https://tr78.fr/2026/12/16/paris-nice-2027-verneuil-sur-seine-accueillera-le-depart-de-la-course-au-soleil/",
+    "date": "2026-12-16",
+    "date_iso": "2026-12-16T10:37:01+00:00",
+    "resume": "Annoncé ce mercredi 16 décembre à Versailles par ASO et le Département des Yvelines, le parcours de la 85e édition de Paris-Nice s'élancera de l’Île de loisirs du Val-de-Seine le dimanche 7 mars. La première étape rejoindra Voisins-le-Bretonneux après 158 kilomètres. La course se terminera à Nice le 14 mars.",
+    "categorie": "yvelines",
+    "sous_cat": "autre",
+    "source_id": "gazette-yvelines",
+    "image": "https://tr78.fr/wp-content/uploads/2026/03/1280-Cyclisme-lancement-paris-nice-2026-epone.jpg"
+  },
+  {
+    "source": "La Gazette en Yvelines",
     "titre": "Leur meeting est annulé : Francis Lalanne et Dieudonné ne sont pas les bienvenus dans les Yvelines",
     "lien": "https://tr78.fr/2026/12/16/leur-meeting-est-annule-francis-lalanne-et-dieudonne-ne-sont-pas-les-bienvenus-dans-les-yvelines/",
     "date": "2026-12-16",
@@ -1595,6 +1607,19 @@
     "sous_cat": "autre",
     "source_id": "gazette-yvelines",
     "image": "https://tr78.fr/wp-content/uploads/2023/05/1280-VEI-BOUCHONS-RETOUR-DE-VACANCES-e1794913401377.jpg"
+  },
+  {
+    "source": "Les services de l’État dans les Yvelines",
+    "titre": "La direction interdépartementale de la police nationale",
+    "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUm1BLXBVRmtXeWtuYUNnRXNFTVA0SFFfS0FyTndmYXhfR1ZZeE90eFJmUFowaURtd3ZaVEFydm1IN2R6UmRWT2h0VTB3Z3E4M3Y5RmRTNlcydXJidVdHNDFRSEJLMl9zREctV2RzbFVVc0R2VWd0TGdYaUhweVFYdGNzSUNLUFRBVm54R0ppYm00aFlkWXBMWnppRlVrNTJFRzlXVQ?oc=5",
+    "date": "2026-11-17",
+    "date_iso": "2026-11-17T08:00:00+00:00",
+    "resume": "La direction interdépartementale de la police nationale  Les services de l’État dans les Yvelines",
+    "categorie": "yvelines",
+    "sous_cat": "autre",
+    "source_id": "yvelines-google",
+    "image": "",
+    "img_checked": true
   },
   {
     "source": "La Gazette en Yvelines",
