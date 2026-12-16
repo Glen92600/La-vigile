@@ -1,5 +1,31 @@
 [
   {
+    "source": "InfoNormandie",
+    "titre": "Yvelines : une femme de 68 ans portée disparue aux Mureaux, la police lance un appel à témoins",
+    "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUVN6ZlZrUm1lX3B4T285anhzckkxOTg3ZmVtTlpsa1AtNHdEeTM2T3k5TXYzeUpQdHNicHNNeS1Vb2ZqbmtkNjA1ZUUtek5veEtXUmloVklTZjVvRGdfTHJyV2xFNGFiUURpLTJubEhoZkZ0bXRlaXdOWC0yR2xPWm5VSU1PRlMxQW5HV3NXUnNTdk10aXEyU0NXcC1WbUQwMWM3RFFhZEJ6UDhYaXRpOEZHaGp5OTdpUUpSZG9ldmk4cG5JR251RWItZFRDUQ?oc=5",
+    "date": "2026-12-16",
+    "date_iso": "2026-12-16T11:30:00+00:00",
+    "resume": "Yvelines : une femme de 68 ans portée disparue aux Mureaux, la police lance un appel à témoins  InfoNormandie",
+    "categorie": "yvelines",
+    "sous_cat": "autre",
+    "source_id": "yvelines-google",
+    "image": "",
+    "img_checked": true
+  },
+  {
+    "source": "Actu.fr",
+    "titre": "APPEL A TEMOINS : la police des Yvelines a besoin de votre aide",
+    "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQLWZGeV9qdzItSjhFaWlWN2NzOWEyMmE3NFBfQjZsZy1KYkRPNm5WZ0dnQzVGNzVBUlBrYS1BbnpFNURJUlVac0hKUDRlOXpDZVQ5MlZfYm1JdVFXY3M2X0lCTkJyeEo0VU5mdmJ0QTB5QjZobm1UYmQwYTFqNEJnUGRTcFFLTFhqb24ybXVZQ1ZYdzh6eEx3eHU2S3doTlRxX2wwaGdDNmxKcmhXVUh4NWQxZmlTSnBGeTJveEx1X0Y?oc=5",
+    "date": "2026-12-16",
+    "date_iso": "2026-12-16T11:07:28+00:00",
+    "resume": "APPEL A TEMOINS : la police des Yvelines a besoin de votre aide  Actu.fr",
+    "categorie": "yvelines",
+    "sous_cat": "autre",
+    "source_id": "yvelines-google",
+    "image": "",
+    "img_checked": true
+  },
+  {
     "source": "La Gazette en Yvelines",
     "titre": "Paris-Nice 2027 : Verneuil-sur-Seine accueillera le départ de la Course au soleil",
     "lien": "https://tr78.fr/2026/12/16/paris-nice-2027-verneuil-sur-seine-accueillera-le-depart-de-la-course-au-soleil/",
@@ -22,6 +48,19 @@
     "sous_cat": "autre",
     "source_id": "gazette-yvelines",
     "image": "https://tr78.fr/wp-content/uploads/2026/12/DieudonneLalanne.jpg"
+  },
+  {
+    "source": "Infos Yvelines",
+    "titre": "Mantes-la-Jolie : dès le 28 décembre, la Maison France Services et l'agence postale ferment",
+    "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQM3h4b0d0ZlZIZzRZNDFhUTRNbkZqaEhxN1BJVGU0MElhejd6NTNjdkZjZDBiWEhsMzdVS3pyTFBOcWxCMDJwRUxHeTRmenZVVm0tWUxtcXZUbG0xXy1WVVVHUC15Q3dJQ2lVWFpXbmxFN3R4QklrWVVKb0RINXE1R29zOUFVS3JZTzBrSDBIMjVOLVk?oc=5",
+    "date": "2026-12-16",
+    "date_iso": "2026-12-16T05:07:00+00:00",
+    "resume": "Mantes-la-Jolie : dès le 28 décembre, la Maison France Services et l'agence postale ferment  Infos Yvelines",
+    "categorie": "yvelines",
+    "sous_cat": "autre",
+    "source_id": "yvelines-google",
+    "image": "",
+    "img_checked": true
   },
   {
     "source": "La Gazette en Yvelines",
