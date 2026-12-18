@@ -1,6 +1,44 @@
 [
   {
     "source": "La Gazette en Yvelines",
+    "titre": "Ce site médiéval des Yvelines remporte 80 000 € du Loto du patrimoine",
+    "lien": "https://tr78.fr/2026/12/18/ce-site-medieval-des-yvelines-remporte-80-000-e-du-loto-du-patrimoine/",
+    "date": "2026-12-18",
+    "date_iso": "2026-12-18T07:01:59+00:00",
+    "resume": "La Fondation du patrimoine a dévoilé le jeudi 17 décembre le montant accordé au prieuré des Moulineaux, retenu pour les Yvelines dans le cadre de la Mission Patrimoine de Stéphane Bern. Cette aide de 80 000€ doit financer, de septembre 2027 à décembre 2028, la sécurisation des vestiges de ce site du XIIe siècle de la forêt de Rambouillet, que la commune de Poigny-la-Forêt veut ouvrir au public à p",
+    "categorie": "yvelines",
+    "sous_cat": "autre",
+    "source_id": "gazette-yvelines",
+    "image": "https://tr78.fr/wp-content/uploads/2026/12/large_IMG_1963_Prieure_de_Poigny_la_Foretee_feb6c73132.jpg"
+  },
+  {
+    "source": "Infos Yvelines",
+    "titre": "Avant de partir pour les fêtes : un stand de la police vendredi 18 décembre à Saint-Germain-en-Laye",
+    "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdlJISkF3cy1nOXZyV3VQMXJJS1Zwa19HLXQ5VkVuckxYelIxUDMyT0NlV0llaWdhRlY3cERPRFV6Y0ZfUlhqRGhSYnl1Wjk4X2U0WDV5OVlCZ1JTYS1WTDRJQWEzQlZoaDFURE5PZUhDTkRncmQ1OHVlTTdsbzJpclIwa3k5UGpDS2RPU25DeFRaWjNmNGtSYlJn?oc=5",
+    "date": "2026-12-18",
+    "date_iso": "2026-12-18T04:55:00+00:00",
+    "resume": "Avant de partir pour les fêtes : un stand de la police vendredi 18 décembre à Saint-Germain-en-Laye  Infos Yvelines",
+    "categorie": "yvelines",
+    "sous_cat": "autre",
+    "source_id": "yvelines-google",
+    "image": "",
+    "img_checked": true
+  },
+  {
+    "source": "Infos Yvelines",
+    "titre": "Vernouillet : dernier jour pour déposer votre projet au budget participatif, avant 18h",
+    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS3FwTGd5dDhIcEZrY2Z6TWR3TjJXWmNIeFNmTDk3REU0b015NzAtVXIzVmIwdGl4dGJPUVQtVWQ3ZXFkZlpGNXdpQXdySnBXRV9iVDd3X1JKRWtPX3JPelpjQUxUNkFSZFZtazB4NFphM2FWWU51ZXlESm9DTzZrRzlNTmtBdW9mc3hyek5zZXIzRmk4cF9ySg?oc=5",
+    "date": "2026-12-18",
+    "date_iso": "2026-12-18T04:49:00+00:00",
+    "resume": "Vernouillet : dernier jour pour déposer votre projet au budget participatif, avant 18h  Infos Yvelines",
+    "categorie": "yvelines",
+    "sous_cat": "autre",
+    "source_id": "yvelines-google",
+    "image": "",
+    "img_checked": true
+  },
+  {
+    "source": "La Gazette en Yvelines",
     "titre": "« Ils repartent avec le sourire » : sept associations se mobilisent pour les étudiants de Saint-Quentin-en-Yvelines",
     "lien": "https://tr78.fr/2026/12/17/ils-repartent-avec-le-sourire-sept-associations-se-mobilisent-pour-les-etudiants-de-saint-quentin-en-yvelines/",
     "date": "2026-12-17",
