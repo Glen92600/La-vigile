@@ -1,5 +1,17 @@
 [
   {
+    "source": "La Gazette en Yvelines",
+    "titre": "La saison 2026 du Poissy Triathlon racontée dans un documentaire",
+    "lien": "https://tr78.fr/2026/12/20/la-saison-2026-du-poissy-triathlon-racontee-dans-un-documentaire/",
+    "date": "2026-12-20",
+    "date_iso": "2026-12-20T15:01:01+00:00",
+    "resume": "Le Poissy Triathlon s'est laissé filmer pendant toute la saison dernière. Le documentaire qui en découle sort sur YouTube à partir du 22 décembre.",
+    "categorie": "yvelines",
+    "sous_cat": "autre",
+    "source_id": "gazette-yvelines",
+    "image": "https://tr78.fr/wp-content/uploads/2026/12/Poissy-Triathlon.jpg"
+  },
+  {
     "source": "Actu.fr",
     "titre": "Dans cette commune des Yvelines, un immense projet d’entreprises avec près de 1 500 emplois créés est en cours",
     "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNN1BiSmpmWjNTcG81emZtZFk2Y2VyQXdoVHA3X0xheV9ISVJxQ1FPUFdYVHQydGFsZC0xZHRoeW9RZEZqdjhaN0dwY3NhUjFwSVBwd1JuUFZxRmNLV1p2UUNEaEZ3OElZS2hKdnd4Y2Y4OEZKUElaZnBjWGc3RzFjRXZQenlSbG15SFp1eWR3VzBERHh3eXo4eHlPUXZLRXZDSG50RDlhSndqdHBXVnJCQ01YakNybHRTcy1tSE5mOWhDdlJtS211NkQxS3FldDI2ckVaVXFrT0lfc3pjOTFUTVhhZmV5dzN4VmluNGRTd295TGVuY2w2VzZ3UFRYZw?oc=5",
@@ -9,6 +21,19 @@
     "categorie": "yvelines",
     "sous_cat": "autre",
     "source_id": "yvelines-google",
+    "image": "",
+    "img_checked": true
+  },
+  {
+    "source": "Fédération Française de Handball",
+    "titre": "TRIEL CHANTELOUP VERNOUILLET VERNEUIL HB vs HBC CONFLANS",
+    "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPendyWWtacEluNEVDRmxPd21CTTFLcU9jczlfNjA2SUozYUkyTGhOXzR5S0huVVFYWjFGMHdia25JNktQVUN3SGlDdzg1dkF2VkNYb1JSeFlwSWVhSEdOaFhhbExQVzZnSE80eW5YQVBLS2hHc00xMGJVQ09ZaExFTF9ZNWpYN3RiZFJGNUFOR3M1SHpxZVBJLWc5VmNla1BzWnBHeklrU1dQYmotNlBSeHNRVVowNVRQY0JzamxaTDQ?oc=5",
+    "date": "2026-12-20",
+    "date_iso": "2026-12-20T07:06:19+00:00",
+    "resume": "TRIEL CHANTELOUP VERNOUILLET VERNEUIL HB vs HBC CONFLANS  Fédération Française de Handball",
+    "categorie": "chanteloup",
+    "sous_cat": "autre",
+    "source_id": "chanteloup-google",
     "image": "",
     "img_checked": true
   },
