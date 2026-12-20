@@ -1,11 +1,36 @@
 [
   {
+    "source": "La Gazette en Yvelines",
+    "titre": "La Mairie veut redonner vie à l'ancien restaurant Les 3 Dés, en plein centre-ville",
+    "lien": "https://tr78.fr/2026/12/20/la-mairie-veut-redonner-vie-a-lancien-restaurant-les-3-des-en-plein-centre-ville/",
+    "date": "2026-12-20",
+    "date_iso": "2026-12-20T07:01:49+00:00",
+    "resume": "La Ville de Mantes-la-Jolie cherche un nouveau restaurateur pour le 22 rue Porte aux Saints, où elle veut une activité « de qualité et à vocation durable » qui contribue à « l'animation du centre-ville ». Les candidats ont jusqu'au mercredi 20 janvier 2027 à 12 h pour déposer leur dossier.",
+    "categorie": "yvelines",
+    "sous_cat": "autre",
+    "source_id": "gazette-yvelines",
+    "image": "https://tr78.fr/wp-content/uploads/2026/12/TroisDes-e1797606807385.jpg"
+  },
+  {
     "source": "Infos Yvelines",
     "titre": "Logement surveillé gratuitement pendant les fêtes à Carrières-sous-Poissy : deux démarches possibles",
     "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ3o1UDUzYWVndmVUS19FY1dMM0Q0bVNtamxvbGRYTHRYQURxR2hHRHc0bkQzenB2VUp1Zm1nSHRmSUh5M3VsRC1hcDhpYnA4T25MVXNUaDBKVDg1RjJWSXdZLXdzdDBWYmVObk9Ea3l3YW8xdjFEWlZDaFVrUFRVMU1tY0ZmcjNFV3FhZ2R1YlYxZENiRlE?oc=5",
     "date": "2026-12-20",
     "date_iso": "2026-12-20T04:52:00+00:00",
     "resume": "Logement surveillé gratuitement pendant les fêtes à Carrières-sous-Poissy : deux démarches possibles  Infos Yvelines",
+    "categorie": "yvelines",
+    "sous_cat": "autre",
+    "source_id": "yvelines-google",
+    "image": "",
+    "img_checked": true
+  },
+  {
+    "source": "Infos Yvelines",
+    "titre": "Versailles : un piéton mortellement percuté par un véhicule de la sécurité d’Emmanuel Macron près de la Lanterne",
+    "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVUNBbW1rbXQ3SnhQS1RSWHJ3Q01YLWc2UFBrUWVaaGt1Yy1Land4VEowZmxtUVI5VTVDWUEzdExKV25BS3VHX3Uyb21CRVV3LVZ3TGZzU3VGOW9HcGVsaDA4cTR0WFJ3U29YTVNwLW4zYVVFVmJVaEN5N3VZTEhxb2hoQzhBRTMxdHdTYkZTaHplWnF5cVBn?oc=5",
+    "date": "2026-12-19",
+    "date_iso": "2026-12-19T22:49:00+00:00",
+    "resume": "Versailles : un piéton mortellement percuté par un véhicule de la sécurité d’Emmanuel Macron près de la Lanterne  Infos Yvelines",
     "categorie": "yvelines",
     "sous_cat": "autre",
     "source_id": "yvelines-google",
