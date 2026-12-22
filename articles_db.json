@@ -1,6 +1,18 @@
 [
   {
     "source": "La Gazette en Yvelines",
+    "titre": "Après trois ans de travaux, le théâtre de Saint-Quentin-en-Yvelines dévoile ses nouveaux espaces",
+    "lien": "https://tr78.fr/2026/12/22/le-theatre-de-saint-quentin-en-yvelines-devoile-ses-nouveaux-espaces/",
+    "date": "2026-12-22",
+    "date_iso": "2026-12-22T11:34:30+00:00",
+    "resume": "Après deux ans et demi de travaux d’extension et de rénovation, le Théâtre de Saint-Quentin-en-Yvelines a inauguré ses nouveaux espaces vendredi 18 décembre.",
+    "categorie": "yvelines",
+    "sous_cat": "autre",
+    "source_id": "gazette-yvelines",
+    "image": "https://tr78.fr/wp-content/uploads/2026/12/InaugurationTheatreDeSqyCL122-768x512-1.webp"
+  },
+  {
+    "source": "La Gazette en Yvelines",
     "titre": "Comment GPSEO veut encadrer l'arrivée des data centers dans la vallée de Seine",
     "lien": "https://tr78.fr/2026/12/22/comment-gpseo-veut-encadrer-larrivee-des-data-centers-dans-la-vallee-de-seine/",
     "date": "2026-12-22",
@@ -309,6 +321,19 @@
     "date": "2026-12-18",
     "date_iso": "2026-12-18T04:49:00+00:00",
     "resume": "Vernouillet : dernier jour pour déposer votre projet au budget participatif, avant 18h  Infos Yvelines",
+    "categorie": "yvelines",
+    "sous_cat": "autre",
+    "source_id": "yvelines-google",
+    "image": "",
+    "img_checked": true
+  },
+  {
+    "source": "Les services de l’État dans les Yvelines",
+    "titre": "Téléphone au volant : jusqu'à un mois de suspension de permis dans les Yvelines",
+    "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSnl5MVJyeThFYVRobjgtMW1TMHhxS185SUJuMnViamFCbWJJeU5oRjdoa2t1TFh4ajJXZVVIRzJCNGxzUVdOMzV3aVVPb001aHJpM1JMYjhCd3BSNlNHM2Uya2syWVpLTFBfSjhGdTV4NVFDUTh1MzljSWw1QlVCekRXSmN0b3M1b0pPdFFwUVRSV0JhalNaU0lkWGpZRFE0NHhxRjV0RXZueEdOc2tfcUd2SFduTVB5NnJvd1lSSE53dmh0TlFCdlJ4SG1KaXc?oc=5",
+    "date": "2026-12-17",
+    "date_iso": "2026-12-17T17:00:26+00:00",
+    "resume": "Téléphone au volant : jusqu'à un mois de suspension de permis dans les Yvelines  Les services de l’État dans les Yvelines",
     "categorie": "yvelines",
     "sous_cat": "autre",
     "source_id": "yvelines-google",
