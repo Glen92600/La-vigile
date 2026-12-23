@@ -1,6 +1,18 @@
 [
   {
     "source": "La Gazette en Yvelines",
+    "titre": "Le Père Noël interdit de ligne J : à Verneuil-sur-Seine, un arrêté pince-sans-rire pour dénoncer les trains supprimés",
+    "lien": "https://tr78.fr/2026/12/23/le-pere-noel-interdit-de-ligne-j-a-verneuil-sur-seine-un-arrete-pince-sans-rire-pour-denoncer-les-trains-supprimes/",
+    "date": "2026-12-23",
+    "date_iso": "2026-12-23T15:01:28+00:00",
+    "resume": "Par un arrêté municipal signé le 16 décembre, le maire Fabien Aufrechter interdit au Père Noël, à ses rennes et à son traîneau d'emprunter la ligne J à destination ou au départ de Verneuil-sur-Seine, du 24 décembre à 00h00 au 25 décembre à 23h59. Derrière le clin d'œil, la Ville adresse un message aux usagers et à la SNCF : elle réclame des trains qui roulent « normalement » sans attendre l'arrivé",
+    "categorie": "yvelines",
+    "sous_cat": "autre",
+    "source_id": "gazette-yvelines",
+    "image": "https://tr78.fr/wp-content/uploads/2026/12/PereNoelLigneJ.jpg"
+  },
+  {
+    "source": "La Gazette en Yvelines",
     "titre": "Ces collégiens achérois veulent créer un jardin autonome",
     "lien": "https://tr78.fr/2026/12/23/quand-des-collegiens-acherois-veulent-creer-un-jardin-autonome/",
     "date": "2026-12-23",
@@ -21,6 +33,19 @@
     "categorie": "yvelines",
     "sous_cat": "autre",
     "source_id": "yvelines-google",
+    "image": "",
+    "img_checked": true
+  },
+  {
+    "source": "Ouest-France",
+    "titre": "ENT. MAULE MEZIERES - CHANTELOUP LES V. US 3-7",
+    "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYVV6c0tCcE1qOF9peFpYVTRVeUJsRVJ5YzhGX0pNWGllZ1N0VGtqZzFJNUJuNlpZZHNKWXV2S2pnTHJDRkd1Z3lEemlwS1VxakVTYjhxWW10QUdmSDBDcHJlMTRzd0NRaFRicmFEUlJWYjJpaGtPV0o3aWFXak9ISHAtMXdxMThqejQyQXQ1d3l1VnNmRUpQZVpqX2ZVZGNfd0pSeFlvcTdpZw?oc=5",
+    "date": "2026-12-23",
+    "date_iso": "2026-12-23T05:23:37+00:00",
+    "resume": "ENT. MAULE MEZIERES - CHANTELOUP LES V. US 3-7  Ouest-France",
+    "categorie": "chanteloup",
+    "sous_cat": "autre",
+    "source_id": "presse-ouestfrance",
     "image": "",
     "img_checked": true
   },
