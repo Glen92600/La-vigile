@@ -1,6 +1,31 @@
 [
   {
     "source": "La Gazette en Yvelines",
+    "titre": "Porte-à-porte, parcs à sapins, déchèterie... Que faire de son sapin après les fêtes dans les Yvelines ?",
+    "lien": "https://tr78.fr/2026/12/24/porte-a-porte-parcs-a-sapins-decheterie-que-faire-de-son-sapin-apres-les-fetes-dans-les-yvelines/",
+    "date": "2026-12-24",
+    "date_iso": "2026-12-24T15:01:33+00:00",
+    "resume": "Après les fêtes, les intercommunalités des Yvelines organisent la collecte des sapins naturels, qui sont ensuite broyés en paillage ou transformés en compost. Ramassage devant chez soi ou parcs à sapins dans les quartiers : les dates et les modalités changent d'une ville à l'autre, de la fin décembre à la fin janvier.",
+    "categorie": "yvelines",
+    "sous_cat": "autre",
+    "source_id": "gazette-yvelines",
+    "image": "https://tr78.fr/wp-content/uploads/2024/01/1280-Mantes-la-ville-sapins.jpg"
+  },
+  {
+    "source": "Infos Yvelines",
+    "titre": "Catastrophe naturelle reconnue à Chanteloup-les-Vignes : fissures à déclarer avant le 23 janvier 2027",
+    "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSEYtUVVEVEt2bVJmVWg3bk93cWJOV0w3RUxvaXl3dHYwb0QxUTNJbDJVTlNuU2JiVG8xYnE1VGxiRnktN2RwTkNOZk5ocmdYenBjU0FUWGhBZHhEZ0puRk5oSk1EbzFqdVdVaE5PZFNXWXQzVGIzbWVUNFhoOHRMRExKZG15U3g1RmN3Y0Z0SQ?oc=5",
+    "date": "2026-12-24",
+    "date_iso": "2026-12-24T14:50:00+00:00",
+    "resume": "Catastrophe naturelle reconnue à Chanteloup-les-Vignes : fissures à déclarer avant le 23 janvier 2027  Infos Yvelines",
+    "categorie": "chanteloup",
+    "sous_cat": "autre",
+    "source_id": "chanteloup-google",
+    "image": "",
+    "img_checked": true
+  },
+  {
+    "source": "La Gazette en Yvelines",
     "titre": "L'école Robert-Badinter de Carrières-sous-Poissy fait sa rentrée en janvier",
     "lien": "https://tr78.fr/2026/12/24/lecole-robert-badinter-de-carrieres-sous-poissy-fait-sa-rentree-en-janvier/",
     "date": "2026-12-24",
